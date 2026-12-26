@@ -190,10 +190,6 @@ picture.onerror = () => {   // backup image if the path is wrong
 };
 picture.src = PROFILE.picture;
 $("name").textContent = PROFILE.name;
-const hour = new Date().getHours();
-const greeting = hour >= 5 && hour < 12 ? "Good morning!" : hour >= 12 && hour < 18 ? "Good afternoon!" : "Good evening!";
-$("tagline").textContent = greeting + " " + PROFILE.tagline;
-$("footer").textContent = "© " + new Date().getFullYear() + " " + PROFILE.name + ". Thanks for stopping by.";
 
 // Projects
 const cards = PROJECTS.map(p => {
